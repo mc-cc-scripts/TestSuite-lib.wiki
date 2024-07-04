@@ -4,12 +4,14 @@ To use it in a testing env. like busted:
 
 ```lua
 -- this needs to be GLOBAL, to take effect in the script you are trying to test
--- in CC, "new" is a global "type"
-new = require('.vector.lua')
--- or
-new = scm:load('vector')
+-- in CC, "vector" is a global name
+vector = require('.vector.lua')
+
+local vectorOne = vector.new(1, 2, 3)
+
+--...
 ```
-The script should then handle "new" just like the <a link="https://tweaked.cc/module/vector.html">CC Documentation</a> describes.
+The script should then handle the vector just like the <a link="https://tweaked.cc/module/vector.html">CC Documentation</a> describes.
 
 
 ## Requirements

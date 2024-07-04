@@ -26,8 +26,8 @@ Locally you can just get the files and add them to your .gitignore file, as to n
 # Usage
 ```lua
 -- Require f.e. vectorSuit
-new = require('./vector/vector.lua')
--- Remember to use the variablename that is used in the script you want to test, which is usally the
--- global one defined by CC!
+vector = require('./vector/vector.lua')
+-- Remember to use the variablename that is used in the script you want to test
+-- which is usally the global one defined by CC!
 
 ```
